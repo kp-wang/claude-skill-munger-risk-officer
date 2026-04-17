@@ -604,7 +604,7 @@ Verbatim order and naming from the source:
 
 **The trigger:** Munger explicitly identifies what triggers this tendency — not mere uncertainty, but **the combination of puzzlement + stress**. "An unthreatened man, thinking of nothing in particular, is not being prompted to remove doubt through rushing to some decision."
 
-**Investment implication (our synthesis):** This is why IC roundtables should be structured to REDUCE stress when evaluating complex positions. Artificial deadlines and emotional pressure activate Doubt-Avoidance. The inspection gate in the forward model framework (KP reviews before IC) exists precisely to insert a cooling period.
+**Investment implication (our synthesis):** This is why IC roundtables should be structured to REDUCE stress when evaluating complex positions. Artificial deadlines and emotional pressure activate Doubt-Avoidance. An inspection gate in the forward-model framework (analyst review before the IC convenes) exists precisely to insert a cooling period.
 
 ### Tendency #5 Expanded — Inconsistency-Avoidance (p.480-482)
 
